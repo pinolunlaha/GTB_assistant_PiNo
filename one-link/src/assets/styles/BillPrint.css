@@ -1,0 +1,622 @@
+.BillPrint_Container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 60px;
+    height: 100%;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    padding: 5px 5px 0 5px;
+    background-image: linear-gradient(to right, rgba(0,50,97,100), rgba(13,127,203,100));
+
+ 
+}
+.billselect {
+    position: relative;;
+    grid-column: 1/4;
+    align-items: center;
+    padding: 5px 5px;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    
+}
+.billselect i{
+    position: absolute;
+    top: 35%;
+    left: 18px;
+    font-size: 18px;
+    color: #fff;
+}
+.billselect select{
+    cursor: pointer;
+    color: aliceblue;
+    width: 100%;
+    height: 100%;
+    padding-left: 35px;
+    background:none;
+    border: 2px solid #fff;  
+    font-family: NotoSansLaoUI-Regular, Roboto-Regular;
+    font-size: 16px;
+}
+
+.billselect option{
+    color: aliceblue;
+    background-color: rgba(0,50,97,100);
+}
+
+
+
+.billType {
+    grid-column: 1/3;
+    grid-row: 2/6;
+   padding: 10px;
+   margin: 5px;
+   overflow: scroll;
+   
+}
+
+.billType::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+.txn{
+    width: 100%;
+    padding: 5px;
+}
+
+.txn button{
+   place-items: end;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px;
+    background-color: transparent;
+    font-size: 16px;
+    cursor: pointer;
+}
+.txn input{
+    border: 1px solid #7ca6ca;  
+    background-color: transparent;
+    font-size: 14px;
+    color: #fff;
+    margin-right: 2px;
+    padding: 5px;
+}
+
+.billamount {
+    grid-column: 3/3;
+    grid-row: 2/6;
+    padding: 15px;
+    margin: 5px;
+    box-shadow: 0 8px 8px rgba(0,0,0,0.2);
+}
+.billamount .billamount_detail {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    color: #fff;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.billamount .item1{
+    grid-column: 1/2;
+    text-align: end;
+    padding: 7px;
+    border-right: 1px solid #fff;
+
+}
+.billamount .item2{
+    margin: 7px;
+    grid-column: 2/4;
+}
+.item2 input{
+    font-weight: bold;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 0px solid #fff;
+    color: #fff;
+    outline: none;
+    font-size: 16px;
+}
+
+.Total{
+    margin: 5px 0 0 0;
+    display: grid;
+    grid-template-columns: auto;
+    font-size: 18px;
+    font-weight: bold;
+    
+
+}
+.Total_number{
+ 
+    background-color: #fff;
+    padding: 4px 10px 4px 75px;
+    border-radius: 6px 6px 0px 0px;
+
+}
+.Total_number label {
+    margin-right: 15px;
+    color:#003261;
+
+}
+
+.Total_text{
+    padding: 15px;
+    text-align: center;
+    background-color:#003261;
+    color: #fff;
+    border-radius: 0px 0px 6px 6px;
+    
+
+}
+
+
+/* withdraw page*/
+
+.Container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    
+
+}
+.Container .input_detail {
+    display: inline-block;
+    position: relative;
+    margin: 25px 10px;
+    place-items: center;
+    height: 75px;
+    justify-content: center;
+    opacity: 1;
+}
+
+.Container .input_detail input{
+    padding-left: 35px;
+    width: 85%;
+    height: 45px;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px;
+    background-color: transparent;
+    float: left;
+    outline: none;
+}
+
+#inputicon{
+    position: absolute;
+    left: 10px; /* Adjust as needed */
+    top: 30%;
+    transform: translateY(-50%); /* Adjust for true center alignment */
+    font-size: 19px;
+    color: #fff;
+
+}
+
+
+
+.Container form.searchAccForm{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: 50px;
+    
+}
+.Container .input_detail:hover{
+    opacity: 1;
+}
+
+
+form.searchAccForm #accicon{
+    position: absolute;
+    left: 10px; /* Adjust as needed */
+    top: 50%;
+    transform: translateY(-50%); /* Adjust for true center alignment */
+    color: #fff;/* Icon color */
+    pointer-events: none; /* Allows clicking through the icon */
+    font-size: 18px;
+}
+.Container form.searchAccForm input[type=text]{
+    padding-left: 35px;
+    color: #fff;
+    font-size: 15px;
+    width: 73%;
+    height: 93%;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px 0 0 6px;
+    float: left;
+    outline: none;
+}
+
+input:-webkit-autofill {
+    box-shadow: 0 0 0px 1000px #054e87 inset !important;
+    -webkit-text-fill-color: #fff !important;
+}
+
+.Container form.searchAccForm button{
+    font-size: 18px;
+    width: 16%;
+    height: 100%;
+    border-radius: 0 6px 6px 0;
+    border: 1px solid #fff;  
+    background-color: #fff;
+    color: #003261;
+    cursor: pointer;
+}
+.Container form.searchAccForm button:hover{
+    background-color: #eaeaea;
+}
+input::placeholder {
+    font-size: 14px;
+    color: #fff;
+    opacity: 0.8;
+}
+
+.Container #hide_Acc{
+    position: absolute;
+    left: 10px;
+    top: -30%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+
+    transition: opacity 0.6s;
+}
+
+#input_Acc:not(:placeholder-shown) + #hide_Acc{
+   opacity: 1;
+}
+
+
+.Container #hide_Name{
+    position: absolute;
+    left: 17px;
+    top: -13%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #054e87;
+    transition: opacity 0.6s;
+}
+#input_Name:not(:placeholder-shown) + #hide_Name{
+    opacity: 1;
+ }
+ 
+ 
+.Container #hide_Payto{
+    position: absolute;
+    left: 17px;
+    top: -13%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #003565;
+    transition: opacity 0.6s;
+}
+#input_Payto:not(:placeholder-shown) + #hide_Payto{
+    opacity: 1;
+ }
+ .Container #hide_Tel{
+    position: absolute;
+    left: 17px;
+    top: -13%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #054e87;
+    transition: opacity 0.6s;
+}
+#input_Tel:not(:placeholder-shown) + #hide_Tel{
+    opacity: 1;
+ }
+ .Container #hide_Adrr{
+    position: absolute;
+    left: 17px;
+    top: -13%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #003565;
+    transition: opacity 0.6s;
+}
+#input_Adrr:not(:placeholder-shown) + #hide_Adrr{
+    opacity: 1;
+ }
+ .Container #hide_Curr{
+    position: absolute;
+    left: 17px;
+    top: -13%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #054e87;
+    transition: opacity 0.6s;
+}
+#input_Curr:not(:placeholder-shown) + #hide_Curr{
+    opacity: 1;
+ }
+    
+ .Container .description{
+    grid-column: 1/3;
+    display: inline-block;
+    position: relative;
+    margin: -10px 10px;
+    place-items: center;
+    justify-content: center;
+    opacity: 0.8;
+    height: 75px;
+   
+ }
+ .Container .description input{
+    padding-left: 35px;
+    width: 96%;
+    height: 45px;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px;
+    background-color: transparent;
+    float: left;
+    outline: none;
+    
+
+}
+
+
+.Container #hide_Desc{
+    position: absolute;
+    left: 20px;
+    top: -20%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #003565;
+    transition: opacity 0.6s;
+}
+#input_Desc:not(:placeholder-shown) + #hide_Desc{
+    opacity: 1;
+ }
+
+
+/*print button*/
+.printsubmit{
+    grid-column: 1/3;
+    padding: 8px 50px 15px 50px;
+    margin: 5px;
+    box-shadow: 0 8px 8px rgba(0,0,0,0.2);
+
+}
+.printsubmit button{
+  
+    background-image: linear-gradient(to right, rgba(0,50,97,100) 0%,  rgba(13,127,203,100) 100%); /* Initial gradient */
+    height: 50px;
+    width: 100%;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 16px;
+    transition: background-image 1.5s ease-in-out; /* Transition for the background */
+}
+.printsubmit button:hover{
+    background-image: linear-gradient(to right, rgba(0,50,97,100) 0%, rgba(0,50,97,100) 100%); /* Gradient on hover */
+}
+.printsubmit i{
+    margin-right: 10px;
+}
+
+
+/* Transfer Page*/
+.Container_transfer{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+
+}
+.title_transfer {
+    text-align: center;
+    color: #fff;
+    grid-column: 1/3;
+    margin: 13px 0 -5px 0;
+}
+.internal_transfer{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+   
+   
+}
+.nps_transfer{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    grid-column: 1/3;
+  
+   
+}
+.Container_transfer .nps_transfer .input_detail input {
+    width: 95%;
+}
+.cheque_transfer{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    grid-column: 1/3;
+    margin: 0 0 8px 0 ;
+}
+
+.Container_transfer .cheque_transfer .input_detail input {
+    width: 95%;
+}
+.Container_transfer .input_detail {
+    display: inline-block;
+    position: relative;
+    margin: 10px 10px;
+    opacity: 0.9;
+}
+.Container_transfer .input_detail:hover{
+    opacity: 1;
+}
+.Container_transfer .input_detail input{
+    padding-left: 35px;
+    width: 90%;
+    height: 35px;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px;
+    background-color: transparent;
+    float: left;
+    outline: none;
+}
+.Container_transfer form.searchAccForm{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: 38px;
+
+}
+.Container_transfer form.searchAccForm input[type=text]{
+    box-sizing: border-box; /* make input size is fit to div */
+    color: #fff;
+    font-size: 15px;
+    width: 84%;
+    height: 100%;
+    border: 1px solid #7ca6ca;  
+    border-radius: 6px 0 0 6px;
+    float: left;
+    outline: none;
+    
+}
+
+.Container_transfer form.searchAccForm button{
+    font-size: 18px;
+    width: 16%;
+    height: 100%;
+    border-radius: 0 6px 6px 0;
+    border: 1px solid #fff;  
+    background-color: #fff;
+    color: #003261;
+    cursor: pointer;
+}
+.Container_transfer form.searchAccForm button:hover{
+    background-color: #eaeaea;
+}
+
+.Container_transfer #inputicon{
+    position: absolute;
+    left: 10px; /* Adjust as needed */
+    top: 48%;
+    transform: translateY(-50%); /* Adjust for true center alignment */
+    font-size: 17px;
+    color: #fff;
+
+}
+
+.Container_transfer #hide_leftside{
+    position: absolute;
+    left: 22px;
+    top: -38%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    transition: opacity 0.8s;
+    background-color: #003565;
+}
+#input_id:not(:placeholder-shown) + #hide_leftside{
+    opacity: 1;
+ }
+.Container_transfer #hide_rightside{
+    position: absolute;
+    left: 22px;
+    top: -38%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    transition: opacity 0.8s;
+    background-color: #054e87;
+
+}
+#input_id:not(:placeholder-shown) + #hide_rightside{
+    opacity: 1;
+ }
+.Container_transfer #hide_Name{
+    position: absolute;
+    left: 17px;
+    top: -40%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+
+    transition: opacity 0.6s;
+}
+.Container_transfer #hide_Payto{
+    position: absolute;
+    left: 17px;
+    top: -40%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+ 
+    transition: opacity 0.6s;
+}
+.Container_transfer #hide_Tel{
+    position: absolute;
+    left: 17px;
+    top: -40%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #054e87;
+    transition: opacity 0.6s;
+}
+.Container_transfer #hide_Adrr{
+    position: absolute;
+    left: 17px;
+    top: -35%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #003565;
+    transition: opacity 0.6s;
+}
+
+.Container_transfer #hide_Curr{
+    position: absolute;
+    left: 17px;
+    top: -35%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #054e87;
+    transition: opacity 0.6s;
+}
+
+.Container_transfer .description{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    grid-column: 1/3;
+    margin: 10px 0 8px 0 ;
+}
+ 
+.Container_transfer .description .input_detail input {
+    width: 95%;
+}
+.Container_transfer  #hide_Desc{
+    position: absolute;
+    left: 20px;
+    top: -25%;
+    color: #fff;
+    font-size: 12px;
+    opacity:0;
+    background-color: #003565;
+    transition: opacity 0.6s;
+}
+
+.Container_transfer .material-symbols-outlined {
+    font-size: 22px!important;
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}

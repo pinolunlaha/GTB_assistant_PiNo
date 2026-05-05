@@ -1,0 +1,15 @@
+/* GraphComponent.css */
+.graph_container {
+    position: relative;  /* Ensures the chart fills the container */
+    width: 100%;  /* Ensures the container takes up full width */
+    height: 100%;  /* Ensures the height is also dynamic */
+    max-width: 100%;  /* Prevents the chart from exceeding the width of the parent */
+    
+  }
+  
+  .canvas-container {
+    width: 100%;
+    height: 100%;
+  }
+  
+  

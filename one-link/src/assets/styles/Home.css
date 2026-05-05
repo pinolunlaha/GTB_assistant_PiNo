@@ -1,0 +1,98 @@
+body {
+    font-family: sans-serif;
+    font-size: 17px;
+    margin:0 auto;
+  
+  }
+.home-container{
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    background-image: linear-gradient(to right, rgba(0,50,97,100), rgba(13,127,203,100));
+    border-radius: 0px 0px 0px 0;
+    
+}
+iframe{
+    border: 0;
+}
+.welcome-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    border-radius: 0px 0px 0px 0;
+    position: relative;
+    text-align: center; /* Optional: Centers text horizontally */
+    background-color: #fff;
+    
+}
+.welcome-container .logo{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-57%, -50%); /* Moves the image to the center */
+    width: 120px; /* Adjust size as needed */
+    height: auto; /* Keeps aspect ratio */
+    z-index: 3; 
+
+}
+.welcome-text{
+    color:#003261;
+    padding: 45px 25px 45px 40px;
+    display: flex;
+    background-color: #fff;
+    border-radius: 85px 0px 0px 0;
+    position: relative;
+    z-index: 2; 
+}
+
+.welcome-text h1{
+    margin: -5px -5px -5px -5px;
+    font-size: 60px;
+}
+.welcome-text p{
+    color:#003261;
+    margin: 42px 0 0 10px;
+    font-size: 21px;
+    font-weight: bold;
+ 
+}
+
+
+.icon {
+    align-content: center;
+}
+.login-user .material-symbols-outlined {
+    font-size: 45px !important;
+    color:#fff;
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
+}
+.login-user{
+    display: flex;
+    padding-left: 55px;
+    background-image: linear-gradient(to right, rgba(0,50,97,100), rgba(13,127,203,100));
+    animation: slide-in 1s ease-out forwards; /* Apply the animation */
+    opacity: 0; /* Initially hide */
+    z-index: 1; 
+}
+
+@keyframes slide-in {
+    0% {
+        transform: translateX(-100%); /* Off-screen to the left */
+        opacity: 0; /* Hidden */
+    }
+    100% {
+        transform: translateX(0); /* Final position */
+        opacity: 1; /* Fully visible */
+    }
+}
+
+.login-user label{
+    color:#fff;
+    align-content: center;
+    font-size: 23px;
+    font-weight: bolder;
+}

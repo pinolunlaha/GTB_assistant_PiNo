@@ -1,0 +1,22 @@
+/* src/components/Layout.css */
+.container {
+  background-image: linear-gradient(to right, rgba(0,50,97,100), rgba(13,127,203,100));
+
+}
+.layout {
+    display:grid;
+    grid-template-columns: 300px;
+    grid-template-rows: repeat(10,1fr);
+    height: 100vh;
+    font-family: NotoSansLaoUI-Regular, Roboto-Regular;
+    font-size: 16px;
+  }
+  
+  .content {
+    grid-column: 2/ 3;
+    grid-row: 2/span 10;
+    padding: 0 20px 10px 20px;
+    font-family: NotoSansLaoUI-Regular, Roboto-Regular;
+    font-size: 16px;
+  }
+  

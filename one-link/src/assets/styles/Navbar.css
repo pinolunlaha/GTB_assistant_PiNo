@@ -1,0 +1,47 @@
+/* src/components/Navbar.css */
+.navbar {
+    padding: 5px;
+    box-shadow: 5px 0 5px rgba(0,0,0,0.1);
+    grid-row: 2/span 10;
+    font-weight: bold; /* Set font to bold */
+    font-size: 18px;
+    background-color: #14426d;
+  }
+  
+  .navbar ul {
+    list-style-type: none;
+    padding: 15px 15px;
+    margin: 4px;
+    background-color: #14426d;
+    color: #fff;;
+  }
+  .navbar ul:hover li{
+    opacity: 1;
+    max-height: 200px; /* Adjust as needed */
+  }
+
+  .navbar ul li {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.9s ease-in-out, max-height 0.9s ease-in-out;
+  }
+
+
+  .navbar li:hover {
+    background-color: #fff;
+    
+    
+  }
+  .navbar li:hover a{
+    background-color: #fff;
+    color: #14426d;
+    
+  }
+
+  .navbar li a {
+    padding: 15px;  
+    text-decoration: none;
+    color: #fff;
+    display: block;
+  }

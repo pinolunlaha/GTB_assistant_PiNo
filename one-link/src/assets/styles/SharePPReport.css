@@ -1,0 +1,77 @@
+.SharePPReportContainer{
+    width: 100%; /* Full width of parent */
+    height: 100%; /* Full height of parent */
+    align-items: center; /* Optional: vertical alignment */
+    overflow: hidden; /* Optional: hide content that overflows */
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+    .SharePPReportTotal{
+        width: 100%; /* Full width of parent */
+        height: 35%; /* Full height of parent */
+        box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+        color: #fff;
+        h1{
+            padding-left: 15px;
+            margin-bottom: 5px;
+            margin-top: -5px;
+        }
+        .item{
+            display: flex;
+            flex-direction: row;
+            margin: 5px 0 5px 25px;
+            color: #fff;
+            font-size: 19px;
+            font-weight: bolder;
+            .sub-item1{
+                padding-left: 38px;
+                width: 50%;
+                position: relative;
+                font-size: 1vw; /* Adjust the font size based on viewport width */
+                .material-symbols-outlined {
+                    font-size: 30px;
+                    opacity: 0.9;
+                    position: absolute;
+                    top: 5%;
+                    left: 0px;
+                    font-variation-settings:
+                    'FILL' 0,
+                    'wght' 400,
+                    'GRAD' 0,
+                    'opsz' 24
+                }
+            }
+           
+        }
+
+    }
+    .SharePPReportList{
+        width: 100%; /* Full width of parent */
+        height: 65%; /* Full height of parent */
+        box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+
+        .search-bar{
+            width: 100%; /* Full width of parent */
+            height: 10%; /* Full height of parent */
+            display: flex;
+            flex-direction: row;
+            background-color: aliceblue;
+            margin-top: 5px;
+        }
+
+        .item-list{
+            width: 100%; /* Full width of parent */
+            height: 100%; /* Full height of parent */
+            padding: 10px 2px 0 2px;
+            overflow: scroll;    
+        }
+        .item-list::-webkit-scrollbar {
+            display: none;
+        }
+
+}
+}
